@@ -11,7 +11,7 @@ import "./MatrixRain.css";
  */
 const MatrixRain = ({
   fontSize = 16,            // px
-  fadeAlpha = 0.08,         // 0.05–0.12: estela
+  fadeAlpha = 0.12,         // 0.05–0.12: estela
   color = "#00ff66",
   spawnChance = 0.035,
   speed = 0.1,              // legacy

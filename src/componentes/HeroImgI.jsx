@@ -123,10 +123,6 @@ const Hero = () => {
           <p className="titular" data-split="words">
             Aníbal Cáceres — CEO de Morph Analytics
           </p>
-
-          <a className="cta-button" href="#contacto" data-split="words">
-            Hablemos
-          </a>
         </div>
       </div>
     </section>

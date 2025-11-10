@@ -53,7 +53,7 @@ const Header = () => {
       <nav className="nav-container">
         <div className="logo">
           <a href="/" onClick={onNavClick}>
-            <img src="Images/Logo_Transparente.png" alt="Morph Analytics" />
+            <img src="Images/transparenteblanco.png" alt="Morph Analytics" />
           </a>
         </div>
 

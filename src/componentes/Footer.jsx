@@ -1,8 +1,9 @@
 import React from 'react';
 import './Footer.css'; // Assuming you have a CSS file for styling
 // react icons
-import { FaFacebook, FaTwitter, FaInstagram } from 'react-icons/fa';
+//import { FaFacebook, FaTwitter, FaInstagram } from 'react-icons/fa';
 import { FaLinkedin } from 'react-icons/fa';
+import { FaEnvelope } from 'react-icons/fa';
 const Footer = () => {
     return (
         <footer>
@@ -11,6 +12,10 @@ const Footer = () => {
                     <li>
                         <a href="https://www.linkedin.com/company/morph-analytics" target="_blank" rel="noopener noreferrer">
                             <FaLinkedin /> LinkedIn
+                        </a>
+                        
+                        <a href="mailto:info@morphanalytics.com.ar" target="_blank" rel="noopener noreferrer">
+                            <FaEnvelope /> info@morphanalytics.com.ar
                         </a>
                     </li>
                 </ul>

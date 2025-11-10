@@ -46,3 +46,7 @@ footer a:hover {
     color: #21a1f1;
 }
 
+.social-links li {
+  display: flex;
+  gap: 1.5rem; /* ajustá el valor a gusto */
+}
